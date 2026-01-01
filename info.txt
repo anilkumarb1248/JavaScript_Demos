@@ -1,0 +1,5 @@
+Use a Local Development Server (Recommended)
+This is the standard way developers work. You "host" your files locally so the browser treats them like a real website.
+•	VS Code Users: Install the "Live Server" extension. Once installed, right-click your index.html and select "Open with Live Server".
+•	Node.js Users: If you have Node installed, you can run npx serve in your project folder.
+I am using npx serve method and it is working.
